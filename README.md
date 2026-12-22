@@ -21,6 +21,8 @@ Une mise à jour ne change que le logiciel : vos réglages, raccourcis, pinceaux
 
 Pour ne pas recevoir les mises à jour, créez un fichier vide nommé `sans-mise-a-jour` dans `%LOCALAPPDATA%\Celo`.
 
+Pour essayer Celo avec des réglages neufs sans toucher aux vôtres, créez un fichier vide nommé `profil-a-part` dans `%LOCALAPPDATA%\Celo` : Celo range alors ses réglages dans `%LOCALAPPDATA%\Celo\profil`. Supprimez le fichier pour retrouver vos réglages habituels.
+
 ## Vos fichiers
 
 | Quoi | Où |

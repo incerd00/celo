@@ -6,13 +6,11 @@
 
 Un seul fichier, rien à installer, pas de compte. Windows 10 ou 11, 64 bits. · [Nouveautés](https://github.com/incerd00/celo/releases) · [English](README.en.md)
 
-![La fenêtre de Celo : le dessin avec la pelure d'oignon, la timeline, les calques et la feuille d'exposition](images/celo.png)
+![La fenêtre de Celo : la feuille, les outils, la timeline, les calques et la feuille d'exposition](images/animation.png)
 
 ## Ce que Celo sait faire
 
 ### Animer
-
-![Mochi, un petit personnage, saute dans un pré](images/animation.gif)
 
 - **Timeline par dessins** : un dessin se tient sur 1, 2, 3 images ou plus, et se glisse pour changer le rythme.
 - **Pelure d'oignon** et **table lumineuse** pour dessiner entre deux clés, avec une aide à l'intervalle qui pose des repères sans dessiner à votre place.
@@ -23,15 +21,13 @@ Un seul fichier, rien à installer, pas de compte. Windows 10 ou 11, 64 bits. ·
 
 Vous placez vos dessins sur la timeline, Celo remplit la feuille avec les notations des studios japonais : ① clé, △ référence, 、 intervalle, 止メ, リピート, 逆シート, ×, mouvements de caméra, glissements et fondus. Dialogues, bruitages et mémo s'ajoutent d'un double-clic.
 
-<a href="images/feuille-complete.png"><img src="images/feuille-exposition.png" width="560" alt="Une feuille d'exposition remplie par Celo"></a>
-
-Cliquez sur la feuille pour la voir en entier. Export en PDF, PNG et XDTS.
+Export en PDF, PNG et XDTS.
 
 ### Storyboard
 
 La page se remplit pendant que vous dessinez : image, action, dialogue et durée de chaque cadre. Le storyboard se lit aussi comme une animatique dans la timeline, et s'exporte en PDF ou PNG.
 
-![Un storyboard dans Celo : le cadre en cours et la page complète](images/storyboard.png)
+![Le storyboard : le cadre en cours et la page complète](images/storyboard.png)
 
 ### Colorier vite et proprement
 
@@ -40,17 +36,11 @@ La page se remplit pendant que vous dessinez : image, action, dialogue et durée
 - **Entourer et remplir** : entourez une zone, tout ce qui est fermé dedans prend la couleur.
 - **Remplacer une couleur** sur un dessin ou sur toute la piste, aérographe et dégradé dans une zone.
 
-![Avant, pendant et après un passage du pinceau de remplissage](images/remplissage.png)
-
 **Palette de colo** : posez une image, ses couleurs principales se rangent toutes seules. Ou gardez l'image sous les yeux et piochez dedans.
-
-![La palette de colo : les couleurs tirées d'une image, et l'image où les prendre](images/palette.png)
 
 ### Caméra
 
 Panoramiques, zooms, rotations et secousses par images clés. Les cadrages sont notés Ⓐ, Ⓑ, Ⓒ sur le layout comme sur la feuille d'exposition.
-
-<img src="images/camera.png" width="720" alt="Un layout avec ses trois cadrages">
 
 ### Dessiner
 
@@ -59,6 +49,8 @@ Panoramiques, zooms, rotations et secousses par images clés. Les cadrages sont 
 - Symétrie, règle de perspective, fluidité, sélection, transformation, courbes et figures.
 - Fenêtre de référence pour garder des images à côté du dessin.
 - **Mode illustration**, sans timeline.
+
+![Le mode illustration, sans timeline](images/illustration.png)
 
 ### Avec vos autres logiciels
 
@@ -119,4 +111,4 @@ Supprimez `Celo.exe` et le dossier `%LOCALAPPDATA%\Celo`. Vos réglages et vos p
 
 ---
 
-Mochi et les dessins de cette page ont été faits pour montrer Celo. Clip Studio Paint est une marque de son éditeur ; Celo n'a aucun lien avec lui.
+Clip Studio Paint est une marque de son éditeur ; Celo n'a aucun lien avec lui.

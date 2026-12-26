@@ -31,6 +31,10 @@ La page se remplit pendant que vous dessinez : image, action, dialogue et durée
 
 ### Colorier vite et proprement
 
+**Le seau ne laisse pas de trous.** Un clic, et les cheveux sont pleins jusqu'à la pointe de chaque mèche, sans pixel blanc oublié le long des traits. On entoure ensuite les reflets, et ils prennent leur couleur d'un coup.
+
+![Le seau dans Celo : un clic remplit les cheveux jusqu'au bout des mèches, le zoom montre qu'il ne reste pas de trou, puis les reflets sont entourés et remplis](images/seau.gif)
+
 - **Seau** qui va jusqu'au bout des mèches et passe sous les traits.
 - **Pinceau de remplissage** : passez sur les petits vides oubliés, ils se remplissent quand vous relâchez. Les traits et les couleurs déjà posées ne bougent pas.
 - **Entourer et remplir** : entourez une zone, tout ce qui est fermé dedans prend la couleur.

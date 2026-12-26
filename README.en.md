@@ -33,6 +33,10 @@ The page fills in while you draw: picture, action, dialogue and time of each pan
 
 ### Colour quickly and cleanly
 
+**The bucket leaves no gaps.** One click and the hair is full to the tip of every strand, with no white pixel left along the lines. Then circle the highlights, and they take their colour in one go.
+
+![The bucket in Celo: one click fills the hair to the tips, the zoom shows no gap left, then the highlights are circled and filled](images/seau.gif)
+
 - **Bucket** that reaches the very tips of hair and goes under the lines.
 - **Fill brush**: brush over the small gaps you missed, they fill when you lift the pen. Lines and colours already laid do not change.
 - **Enclose and fill**: circle an area, everything closed inside takes the colour.

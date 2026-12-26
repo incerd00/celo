@@ -15,7 +15,7 @@ The screenshots show the French interface. Celo is also available in English, Ja
 ### Animate
 
 - **A timeline made of drawings**: hold a drawing for 1, 2, 3 frames or more, and drag it to change the timing.
-- **Onion skin** and **light table** to draw between two keys, with an in-between helper that places marks and never draws for you.
+- **Onion skin** and **light table** to draw between two keys.
 - **Playback prepared in advance**, looping, with sound (WAV, MP3, M4A…).
 - Import a video, pictures and sound, as reference.
 
@@ -36,9 +36,19 @@ The page fills in while you draw: picture, action, dialogue and time of each pan
 - **Bucket** that reaches the very tips of hair and goes under the lines.
 - **Fill brush**: brush over the small gaps you missed, they fill when you lift the pen. Lines and colours already laid do not change.
 - **Enclose and fill**: circle an area, everything closed inside takes the colour.
-- **Replace a colour** on one drawing or on the whole track, airbrush and gradient inside an area.
+- **Airbrush and gradient** inside an area.
 
-**Colour palette**: drop a picture and its main colours are sorted for you. Or keep the picture in view and pick from it.
+**Colouring palette**: drop a reference picture and pick from it with the eyedropper, or let Celo sort its main colours for you.
+
+<img src="images/palette-image.png" width="330" align="top" alt="Colouring palette, picture tab: the reference stays in view and the eyedropper picks from it"> <img src="images/palette-couleurs.png" width="330" align="top" alt="Colouring palette, Colors tab: the main colours of the picture, ready to use">
+
+**Replace colours**: Celo lists every colour of the drawing. Change one on the right of the arrow and it changes everywhere it was laid, on this drawing or on all those of the track.
+
+![Replace colours: the numbered list of colours, next to the drawing](images/remplacer-couleurs-1.jpg)
+
+Another skin tone or a darker mood is set without recolouring anything by hand.
+
+![Replace colours: several shades changed at once on a character](images/remplacer-couleurs-2.jpg)
 
 ### Camera
 

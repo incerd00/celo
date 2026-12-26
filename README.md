@@ -13,7 +13,7 @@ Un seul fichier, rien à installer, pas de compte. Windows 10 ou 11, 64 bits. ·
 ### Animer
 
 - **Timeline par dessins** : un dessin se tient sur 1, 2, 3 images ou plus, et se glisse pour changer le rythme.
-- **Pelure d'oignon** et **table lumineuse** pour dessiner entre deux clés, avec une aide à l'intervalle qui pose des repères sans dessiner à votre place.
+- **Pelure d'oignon** et **table lumineuse** pour dessiner entre deux clés.
 - **Lecture préparée d'avance**, en boucle, avec le son (WAV, MP3, M4A…).
 - Import d'une vidéo, images et son, pour s'en servir de référence.
 
@@ -34,9 +34,19 @@ La page se remplit pendant que vous dessinez : image, action, dialogue et durée
 - **Seau** qui va jusqu'au bout des mèches et passe sous les traits.
 - **Pinceau de remplissage** : passez sur les petits vides oubliés, ils se remplissent quand vous relâchez. Les traits et les couleurs déjà posées ne bougent pas.
 - **Entourer et remplir** : entourez une zone, tout ce qui est fermé dedans prend la couleur.
-- **Remplacer une couleur** sur un dessin ou sur toute la piste, aérographe et dégradé dans une zone.
+- **Aérographe et dégradé** dans une zone.
 
-**Palette de colo** : posez une image, ses couleurs principales se rangent toutes seules. Ou gardez l'image sous les yeux et piochez dedans.
+**Palette de colo** : posez une image de référence et piochez dedans à la pipette, ou laissez Celo ranger ses couleurs principales toutes seules.
+
+<img src="images/palette-image.png" width="330" align="top" alt="Palette de colo, onglet Image : la référence reste sous les yeux, la pipette pioche dedans"> <img src="images/palette-couleurs.png" width="330" align="top" alt="Palette de colo, onglet Couleurs : les couleurs principales de l'image, prêtes à poser">
+
+**Remplacer les couleurs** : Celo liste toutes les couleurs du dessin. Changez-en une à droite de la flèche, elle change partout où elle est posée, sur ce dessin ou sur tous ceux de la piste.
+
+![Remplacer les couleurs : la liste numérotée des couleurs, à côté du dessin](images/remplacer-couleurs-1.jpg)
+
+Un autre ton de peau ou une ambiance plus sombre se règle sans rien recolorier à la main.
+
+![Remplacer les couleurs : plusieurs teintes changées d'un coup sur un personnage](images/remplacer-couleurs-2.jpg)
 
 ### Caméra
 
